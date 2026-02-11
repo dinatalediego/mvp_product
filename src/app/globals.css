@@ -1,0 +1,10 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans";
+  background: #0b0f14;
+  color: #e6edf3;
+}
+a { color: inherit; text-decoration: none; }
+input, select, textarea, button { font: inherit; }
